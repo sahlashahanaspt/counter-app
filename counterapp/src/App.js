@@ -11,7 +11,7 @@ function App() {
       <button
         onClick={() => setCount(count + 1)}
         style={{
-          backgroundColor: "green",
+          backgroundColor: "red",
           color: "white",
           padding: "10px 20px",
           marginRight: "10px",
@@ -26,7 +26,7 @@ function App() {
       <button
         onClick={() => count > 0 && setCount(count - 1)}
         style={{
-          backgroundColor: "red",
+          backgroundColor: "green",
           color: "white",
           padding: "10px 20px",
           marginRight: "10px",
